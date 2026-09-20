@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://svg.franklem.com/sitemap-index.xml
